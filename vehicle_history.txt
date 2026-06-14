@@ -1,0 +1,3 @@
+VEHICLE HISTORY
+====================================================
+Plate: AS45 | Type: Car | Slot: A2 | Entry: 2026-06-11 11:38 | Exit: 2026-06-11 11:40 | Hours: 1 | Rate Used: 1000.00 | Fee: 1000.00 RWF
